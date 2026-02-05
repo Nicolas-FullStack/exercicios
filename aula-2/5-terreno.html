@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Terreno</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Terreno</h1>
+
+            <label for="txt1">Digite a largula:</label>
+
+            <input type="number" id="txt1">
+
+
+            <label for="txt2">Digite o comprimento:</label>
+
+            <input type="number" id="txt2">
+
+
+            <label for="txt3">Digite o valor do m2:</label>
+
+            <input type="number" id="txt3">
+
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var largura = document.getElementById("txt1").value;
+
+            var comprimento = document.getElementById("txt2").value;
+
+            var valorM2 = document.getElementById("txt3").value;
+
+            var larguranumero = parseFloat(largura);
+
+            var comprimentoNumero = parseFloat(comprimento);
+
+            var valorM2Numero = parseFloat(valorM2);
+
+            var area = Math.round(larguranumero * comprimentoNumero);
+
+            var valor = Math.round(area * valorM2Numero);
+
+            var mensagem1 = "A area do terreno é de " + area + "m2";
+
+            var mensagem2 = "O valor do terreno é de R$ " + valor;
+
+            alert(mensagem1);
+
+            alert(mensagem2);
+
+
+        }
+
+    </script>
+
+</body>
+</html>

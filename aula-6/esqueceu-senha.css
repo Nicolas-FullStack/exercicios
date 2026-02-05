@@ -1,0 +1,15 @@
+button{
+    width: 100%
+}
+
+input[type="email"]{
+    width: 100%
+}
+
+.cadastro{
+    font-size: 13px
+}
+
+p{
+    font-size: 13px
+}

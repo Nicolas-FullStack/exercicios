@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Soma</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Soma</h1>
+
+            <label for="txt1">Digite um numero:</label>
+
+            <input type="number" id="txt1">
+
+            <label for="txt2">Digite um numero:</label>
+
+            <input type="number" id="txt2">
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+
+            var caixatexto1 = document.getElementById("txt1").value;
+
+            var numero1 = parseInt(caixatexto1);
+
+            var caixatexto2 = document.getElementById("txt2").value;
+
+            var numero2 = parseInt(caixatexto2);
+
+            var soma = numero1 + numero2;
+
+            var mensagem = "A soma é " + soma;
+
+            alert(mensagem);
+
+        }
+
+    </script>
+
+</body>
+</html>

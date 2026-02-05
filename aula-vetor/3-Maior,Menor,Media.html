@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Menor,Maior,Media</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Maior,Menor,Media</h1>
+
+            <label for="txtQtdeNumeros">Digite a quantidade de numeros:</label>
+
+            <input type="number" id="txtQtdeNumeros">
+
+
+            <label for="txtNumero">Digite o numero:</label>
+
+            <input type="number" id="txtNumero">
+
+            <button onclick="botao_click()">Armazenar</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        var numeros = [];
+
+        function botao_click() {
+
+            var txtQuantidadeNumeros = document.getElementById("txtQtdeNumeros");
+
+            var qtdeNumeros = parseInt(txtQuantidadeNumeros.value);
+
+            var txtNumero = document.getElementById("txtNumero");
+
+            if (numeros.lenght < qtdeNumeros) {
+
+                var numeroDigitado = parseInt(txtNumero.value);
+
+                numeros.push(numeroDigitado);
+
+                txtNumero.value = "";
+
+                txtNumero.focus();
+
+            }
+
+            if (numeros.lenght == qtdeNumeros) {
+
+                var maiorNumero;
+                var menorNumero;
+                var soma = 0;
+                var media;
+
+                for (var i = 0; i < numeros.lenght; i++) {
+
+                    var numeros = numeros[i];
+
+                    if (maiorNumero == underfined || numero > maiorNumero) {
+                        maiorNumero = numero;
+                    }
+                    if (menorNumero == underfined || numero < menorNumero) {
+                        menorNumero = numero;
+                    }
+
+                    soma = soma + numero;
+
+                }
+
+                media = soma / numeros.lenght;
+
+
+                alert("O maior numero é " + maiorNumero + ". O menor numero é " + menorNumero + ". A media é " + media); 
+
+                numeros = [];
+
+                txtQuantidadeNumeros.value = "";
+            }
+
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Mercado</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Troco</h1>
+
+            <label for="txt1">Digite o preco:</label>
+
+            <input type="number" id="txt1">
+
+
+            <label for="txt2">Digite a quantidade:</label>
+
+            <input type="number" id="txt2">
+
+
+            <label for="txt3">Digite o valor dado pelo cliente R$:</label>
+
+            <input type="number" id="txt3">
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+
+            var precoUnitario = document.getElementById("txt1").value;
+
+            var quantidade = document.getElementById("txt2").value;
+
+            var valordadopelocliente = document.getElementById("txt3").value;
+
+            var precoUnitarioNumero = parseFloat(precoUnitario);
+
+            var quantidadeNumero = parseFloat(quantidade);
+
+            var valordadopeloclienNumero = parseFloat(valordadopelocliente);
+
+            var valorTotal = precoUnitario * quantidadeNumero;
+
+            var troco = valordadopeloclienNumero - valorTotal;
+
+            var mensagem = "O troco do client sera de R$ " + troco;
+
+            alert(mensagem);
+        }
+
+    </script>
+
+</body>
+</html>

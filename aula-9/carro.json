@@ -1,0 +1,10 @@
+﻿{
+  "carro": {
+    "marca": "Honda",
+    "modelo": "Fix",
+    "placa": "DEX-2333",
+    "cor": "Preto",
+    "anoFabricacao": 2012
+  }
+
+}
